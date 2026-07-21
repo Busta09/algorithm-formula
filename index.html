@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shape & BMI Calculators</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="/style.css">
+</head>
+
+<body>
+
+    <header class="page-header">
+        <p class="page-header__eyebrow">Mensuration Assignment</p>
+        <h1>Shape & BMI Calculators</h1>
+        <p class="page-header__sub">Enter your values, then hit calculate — logic to be added in JavaScript.</p>
+    </header>
+
+    <main class="grid">
+
+        <!-- a. Triangle -->
+        <section class="calc-card">
+            <span class="calc-card__bar"></span>
+            <h2>Triangle</h2>
+            <p class="formula">Area = ½ × base × height</p>
+            <label>Base
+                <input type="number" placeholder="Enter base" id="triangleBase">
+            </label>
+            <label>Height
+                <input type="number" placeholder="Enter height" id="triangleHeight">
+            </label>
+            <button type="button" onclick="getTriangleArea()">Calculate</button>
+            <p class="result" id="triAnswer">Result will appear here</p>
+        </section>
+
+        <!-- b. Square -->
+        <section class="calc-card">
+            <span class="calc-card__bar"></span>
+            <h2>Square</h2>
+            <p class="formula">Area = side²</p>
+            <label>Side
+                <input type="number" placeholder="Enter side length" id="sqrLength">
+            </label>
+            <button type="button" onclick="getSquareArea()">Calculate</button>
+            <p class="result" id="sqrAnswer">Result will appear here</p>
+        </section>
+
+        <!-- c. Circle -->
+        <section class="calc-card">
+            <span class="calc-card__bar"></span>
+            <h2>Circle</h2>
+            <p class="formula">Area = π × radius²</p>
+            <label>Radius
+                <input type="number" placeholder="Enter radius" id="cirRadius">
+            </label>
+            <button type="button" onclick="getCircleArea()">Calculate</button>
+            <p class="result" id="cirAnswer">Result will appear here</p>
+        </section>
+
+        <!-- d. Quadrilateral -->
+        <section class="calc-card">
+            <span class="calc-card__bar"></span>
+            <h2>Quadrilateral</h2>
+            <p class="formula">Area = ½ × diagonal × (h1 + h2)</p>
+            <label>Diagonal
+                <input type="number" placeholder="Enter diagonal" id="diagonalSide">
+            </label>
+            <label>Height 1
+                <input type="number" placeholder="Enter first height" id="heightA">
+            </label>
+            <label>Height 2
+                <input type="number" placeholder="Enter second height" id="heightB">
+            </label>
+            <button type="button" onclick="getQuadrilateralArea()">Calculate</button>
+            <p class="result" id="quadAnswer">Result will appear here</p>
+        </section>
+
+        <!-- e. Rhombus -->
+        <section class="calc-card">
+            <span class="calc-card__bar"></span>
+            <h2>Rhombus</h2>
+            <p class="formula">Area = ½ × d1 × d2</p>
+            <label>Diagonal 1
+                <input type="number" placeholder="Enter first diagonal" id="diagonalA">
+            </label>
+            <label>Diagonal 2
+                <input type="number" placeholder="Enter second diagonal" id="diagonalB">
+            </label>
+            <button type="button" onclick="getRhombusArea()">Calculate</button>
+            <p class="result" id="rhomAnswer">Result will appear here</p>
+        </section>
+
+        <!-- f. Trapezium -->
+        <section class="calc-card">
+            <span class="calc-card__bar"></span>
+            <h2>Trapezium</h2>
+            <p class="formula">Area = ½ × (a + b) × height</p>
+            <label>Side a
+                <input type="number" placeholder="Enter side a" id="sideOne">
+            </label>
+            <label>Side b
+                <input type="number" placeholder="Enter side b" id="sideTwo">
+            </label>
+            <label>Height
+                <input type="number" placeholder="Enter height" id="heightSide">
+            </label>
+            <button type="button" onclick="getTrapeziumArea()">Calculate</button>
+            <p class="result" id="trapAnswer">Result will appear here</p>
+        </section>
+
+        <!-- g. Parallelogram -->
+        <section class="calc-card">
+            <span class="calc-card__bar"></span>
+            <h2>Parallelogram</h2>
+            <p class="formula">Area = base × height</p>
+            <label>Base
+                <input type="number" placeholder="Enter base" id="baseSide">
+            </label>
+            <label>Height
+                <input type="number" placeholder="Enter height" id="heightSide">
+            </label>
+            <button type="button" onclick="getParallelogramArea()">Calculate</button>
+            <p class="result" id="paraAnswer">Result will appear here</p>
+        </section>
+
+        <!-- h. BMI -->
+        <section class="calc-card calc-card--bmi">
+            <span class="calc-card__bar"></span>
+            <h2>Body Mass Index</h2>
+            <p class="formula">BMI = weight (kg) ÷ height² (m)</p>
+            <label>Weight (kg)
+                <input type="number" placeholder="Enter weight in kg" id="weightSize">
+            </label>
+            <label>Height (m)
+                <input type="number" placeholder="Enter height in meters" id="heightLength">
+            </label>
+            <button type="button" onclick="getBodyMassIndex()">Calculate</button>
+            <p class="result" id="bmiAnswer">Result will appear here</p>
+        </section>
+
+    </main>
+
+</body>
+<script src="/script.js"></script>
+
+</html>

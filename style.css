@@ -1,0 +1,188 @@
+/* ============================================
+   Shape & BMI Calculators — "Botanical" theme
+   Sage background, deep forest text, gold accent
+   Serif display headings + clean sans body
+   ============================================ */
+
+:root {
+    --bg: #10160F;
+    --card: #182018;
+    --border: #2A362A;
+    --text: #EDF3EA;
+    --text-soft: #93A390;
+    --accent: #4CAE7F;
+    --accent-hover: #3D9169;
+    --gold: #D9B24C;
+    --radius: 16px;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: var(--bg);
+    font-family: 'DM Sans', sans-serif;
+    color: var(--text);
+    padding: 48px 24px 64px;
+}
+
+/* ---------- Page header ---------- */
+
+.page-header {
+    max-width: 1100px;
+    margin: 0 auto 40px;
+    text-align: center;
+}
+
+.page-header__eyebrow {
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin: 0 0 10px;
+}
+
+.page-header h1 {
+    font-family: 'DM Serif Display', serif;
+    font-size: 34px;
+    font-weight: 400;
+    margin: 0 0 10px;
+    color: var(--text);
+}
+
+.page-header__sub {
+    font-size: 14px;
+    color: var(--text-soft);
+    margin: 0;
+}
+
+/* ---------- Grid ---------- */
+
+.grid {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 22px;
+}
+
+/* ---------- Card ---------- */
+
+.calc-card {
+    position: relative;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 26px 22px 22px;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    box-shadow: 0 14px 30px -22px rgba(34, 54, 41, 0.35);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.calc-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 20px 36px -20px rgba(34, 54, 41, 0.4);
+}
+
+.calc-card__bar {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 5px;
+    background: linear-gradient(90deg, var(--accent), var(--gold));
+}
+
+.calc-card h2 {
+    font-family: 'DM Serif Display', serif;
+    font-weight: 400;
+    font-size: 20px;
+    margin: 6px 0 6px;
+}
+
+.formula {
+    font-size: 12.5px;
+    font-style: italic;
+    color: var(--text-soft);
+    margin: 0 0 18px;
+}
+
+label {
+    font-size: 12.5px;
+    font-weight: 500;
+    color: var(--text-soft);
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin-bottom: 12px;
+}
+
+input[type="number"] {
+    padding: 10px 12px;
+    border-radius: 10px;
+    border: 1px solid var(--border);
+    background: #0D120D;
+    color: var(--text);
+    font-family: 'DM Sans', sans-serif;
+    font-size: 14px;
+    outline: none;
+    transition: border-color 0.2s ease;
+}
+
+input[type="number"]:focus {
+    border-color: var(--accent);
+}
+
+input[type="number"]::-webkit-outer-spin-button,
+input[type="number"]::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+button {
+    margin-top: 6px;
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    background-color: var(--accent);
+    color: #FFFFFF;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 0.01em;
+    cursor: pointer;
+    box-shadow: 0 6px 16px -4px rgba(47, 111, 78, 0.5);
+    transition: background 0.2s ease, transform 0.15s ease;
+}
+
+button:hover {
+    background-color: var(--accent-hover);
+    transform: translateY(-1px);
+}
+
+button:active {
+    transform: translateY(0);
+}
+
+.result {
+    margin: 14px 0 0;
+    padding: 10px 12px;
+    border-radius: 10px;
+    background: #1F2A1F;
+    color: var(--text-soft);
+    font-size: 13px;
+    text-align: center;
+}
+
+/* ---------- Responsive ---------- */
+
+@media (max-width: 480px) {
+    .page-header h1 {
+        font-size: 26px;
+    }
+}
